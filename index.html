@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CharX - Design Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Char<span>X</span></h1>
+    <p>Creative Design Studio</p>
+</header>
+
+<section class="container">
+
+    <div class="tools">
+        <h2>Design Your Ideas</h2>
+
+        <label>Choose Design Size</label>
+        <select id="size">
+            <option value="instagram">Instagram Post</option>
+            <option value="poster">Poster</option>
+            <option value="story">Instagram Story</option>
+        </select>
+
+        <label>Enter Your Text</label>
+        <input type="text" id="textInput"
+        placeholder="Enter your design text">
+
+        <label>Text Color</label>
+        <input type="color" id="textColor" value="#ffffff">
+
+        <label>Text Size</label>
+        <input type="range" id="textSize"
+        min="15" max="80" value="35">
+
+        <label>Background Color</label>
+        <input type="color" id="bgColor" value="#6c3b9b">
+
+        <label>Upload Image</label>
+        <input type="file" id="upload" accept="image/*">
+
+        <button onclick="addText()">Add Text</button>
+        <button onclick="downloadDesign()">Download PNG</button>
+        <button class="reset" onclick="resetDesign()">Reset Design</button>
+    </div>
+
+    <div class="preview">
+        <h2>Live Preview</h2>
+        <canvas id="canvas" width="500" height="500"></canvas>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 CharX | Create. Design. Inspire.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
